@@ -1,6 +1,6 @@
 # NFT Marketplace App
 
-This application is hosted at the following URL: https://codergirl247nftmarketplace.netlify.app/ . Please visit the site to explore its features.
+This application is hosted at the following URL: [Deployed Marketplace](https://codergirl247nftmarketplace.netlify.app/) . Please visit the site to explore its features.
 
 # Welcome
 
